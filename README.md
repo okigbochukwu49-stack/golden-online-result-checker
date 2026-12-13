@@ -9,4 +9,4 @@ Features:
 - Shows subjects, scores and grades
 - Print result slip
 
-Live Demo: https://okigbochukwu49-stack.github.io/Golden-online-result-checker-/
+Live Demo: https://okigbochukwu49-stack.github.io/golden-online-result-checker/
